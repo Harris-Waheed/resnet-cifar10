@@ -1,0 +1,6 @@
+# Core dependencies for resnet_cifar10.ipynb
+torch>=2.0
+torchvision>=0.15
+numpy
+matplotlib
+scikit-learn
